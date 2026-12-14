@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "household-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent your household details, get a printed home binder. Install via /plugin marketplace add isatimur/household-md or npx skills add isatimur/household-md.",
+  "plugins": [
+    {
+      "name": "household-md",
+      "source": "./",
+      "description": "household-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/household-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

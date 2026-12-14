@@ -1,0 +1,47 @@
+{
+  "title": "Wren Cottage",
+  "subtitle": "Welcome. Here is how the house works.",
+  "address": "Wren Cottage, Mill Lane, Example Coast",
+  "theme": "label",
+  "paper": "a4",
+  "lang": "en",
+  "sections": [
+    {
+      "kind": "wifi",
+      "network": "WrenCottage-Guest",
+      "password": "seaside-breeze",
+      "notes": "The signal is best in the front room."
+    },
+    {
+      "kind": "contacts",
+      "items": [
+        { "name": "Emergency services", "role": "Police, fire, ambulance", "phone": "999" },
+        { "name": "Ines Duarte", "role": "Your host", "phone": "07700 900601", "notes": "Call or text, 08:00 to 21:00" },
+        { "name": "Coast Medical Centre", "role": "Nearest doctor", "phone": "020 7946 0611" },
+        { "name": "Harbour Taxis", "role": "Local taxi", "phone": "020 7946 0612" }
+      ]
+    },
+    {
+      "kind": "appliances",
+      "items": [
+        { "name": "Coffee machine", "model": "Bean Counter 2", "warranty": "Not needed", "notes": "Fill the tank, press the green button" },
+        { "name": "Wood burner", "model": "Ember 5", "warranty": "Not needed", "notes": "Logs in the shed. Open the vent first." },
+        { "name": "Oven", "model": "Hearth Range 60", "warranty": "Not needed", "notes": "Dial 6 is hot" },
+        { "name": "Washing machine", "model": "Tumble 7 WM", "warranty": "Not needed", "notes": "Cottons at 30 degrees" }
+      ]
+    },
+    {
+      "kind": "bins",
+      "items": [
+        { "name": "Recycling", "day": "Friday", "notes": "Black box by the back door" },
+        { "name": "General waste", "day": "Friday", "notes": "Grey bin by the gate" },
+        { "name": "Food waste", "day": "Friday", "notes": "Small caddy under the sink" }
+      ]
+    },
+    {
+      "kind": "sitter",
+      "title": "House rules",
+      "notes": "- Check-out is at 10:00\n- No shoes upstairs, please\n- Leave the key in the lockbox\n\nThe beach is a five-minute walk down Mill Lane. Take a torch after dark. The path is steep.\n\nThank you for staying."
+    }
+  ]
+}

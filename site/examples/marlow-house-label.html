@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Marlow House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Work+Sans:wght@400..800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdad4;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.page{--u:calc(var(--k)*1mm);position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  padding:calc(var(--u)*17) calc(var(--u)*24) calc(var(--u)*11) calc(var(--u)*19);background:var(--paper);color:var(--ink);font-family:var(--body);
+  font-size:calc(var(--k)*var(--scale,1)*13pt);line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:anywhere}
+.page-head{flex:none;margin-bottom:calc(var(--u)*7)}
+.page-kicker{font-size:.66em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.5em}
+.page-title{font-family:var(--head);font-size:2.5em;line-height:1.04;color:var(--head-ink,var(--ink))}
+.page-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.page-foot{flex:none;display:flex;justify-content:space-between;gap:1em;padding-top:calc(var(--u)*3);font-size:.62em;color:var(--muted)}
+.tabs{position:absolute;top:calc(var(--u)*17);inset-inline-end:0;display:flex;flex-direction:column;align-items:flex-end;gap:calc(var(--u)*1.8)}
+.tab{--tc:var(--t0);writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;width:calc(var(--u)*9);height:calc(var(--u)*17);
+  font-family:var(--head);font-size:.6em;font-weight:700;line-height:1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;color:var(--tab-ink,#fff);
+  background:var(--tc);border-radius:calc(var(--u)*2.4) 0 0 calc(var(--u)*2.4);opacity:.5;overflow:hidden}
+.tab.on{width:calc(var(--u)*13);opacity:1}
+[dir=rtl] .tab{border-radius:0 calc(var(--u)*2.4) calc(var(--u)*2.4) 0}
+.t1{--tc:var(--t1)}.t2{--tc:var(--t2)}.t3{--tc:var(--t3)}.t4{--tc:var(--t4)}.t5{--tc:var(--t5)}
+.grid{width:100%;border-collapse:collapse;table-layout:fixed}
+.grid th{text-align:start;font-size:.7em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.6em .8em}
+.grid td{padding:.85em .8em;vertical-align:top}
+.grid td:first-child{font-weight:700}
+.grid td.ph{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.notes{margin-top:calc(var(--u)*6);font-size:.95em}
+.notes p+p,.notes p+ul,.notes ul+p,.notes ul+ul{margin-top:.7em}
+.notes ul{list-style:none}
+.notes li{position:relative;padding-inline-start:1.3em}
+.notes li::before{content:"";position:absolute;inset-inline-start:.1em;top:.6em;width:.45em;height:.45em;border-radius:50%;background:var(--accent)}
+.sitter{font-size:1.12em;line-height:1.55}
+.wifi-card{position:relative;width:78%;margin:calc(var(--u)*6) auto calc(var(--u)*4);padding:calc(var(--u)*9) calc(var(--u)*10)}
+.wifi-card svg{width:calc(var(--u)*13);height:calc(var(--u)*11);display:block;margin-bottom:calc(var(--u)*3)}
+.wifi-label{font-family:var(--head);font-size:1.9em;line-height:1.05;margin-bottom:calc(var(--u)*5)}
+.wifi-card dl{display:grid;grid-template-columns:max-content 1fr;gap:calc(var(--u)*3.2) calc(var(--u)*5);align-items:center}
+.wifi-card dt{font-size:.72em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wifi-card dd{font-family:var(--mono,var(--body));font-size:1.35em;font-weight:700;padding:.3em .7em;background:var(--chip,rgba(0,0,0,.06));border-radius:.5em;width:fit-content;max-width:100%}
+.cut{text-align:center;font-size:.72em;color:var(--muted);letter-spacing:.04em}
+.cover-body{display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:calc(var(--u)*5)}
+.cover-art{width:calc(var(--u)*92);height:auto;display:block}
+.cover-kicker{font-size:.78em;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.cover-title{font-family:var(--head);font-size:4.1em;line-height:1;color:var(--head-ink,var(--ink));max-width:100%}
+.cover-sub{font-size:1.3em;max-width:80%;color:var(--muted)}
+.cover-address{font-size:.9em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cover-index{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5em .6em;max-width:86%;font-size:.8em}
+.cover-index li{padding:.3em .9em;border-radius:2em;border:1px solid var(--rule);color:var(--ink)}
+.fridge-grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*7) calc(var(--u)*8);align-content:start}
+.fblock h3{font-family:var(--head);font-size:1.45em;line-height:1.1;margin-bottom:.5em;padding-bottom:.3em;border-bottom:2px solid var(--accent)}
+.fblock ul{list-style:none}
+.fblock li{display:flex;justify-content:space-between;gap:.8em;align-items:baseline;padding:.42em 0;border-bottom:1px dotted var(--rule);font-size:1.02em}
+.fblock li b{font-weight:800;text-align:end;white-space:nowrap}
+.fblock li span{min-width:0}
+.fblock li small{display:block;font-size:.76em;color:var(--muted)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.preview .pair{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-label{--paper:#ffffff;--ink:#121212;--accent:#121212;--muted:#555555;--rule:#121212;--chip:#ffe14a;
+  --head:"Bebas Neue","Arial Narrow",Impact,"Noto Sans Arabic","Noto Sans JP",sans-serif;--body:"Work Sans","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;
+  --t0:#121212;--t1:#e0301e;--t2:#1b6fe0;--t3:#121212;--t4:#e0301e;--t5:#1b6fe0;--tab-ink:#fff;
+  border-top:calc(var(--u)*5) solid #121212}
+.theme-label .page-kicker{display:inline-block;background:#121212;color:#ffe14a;padding:.35em .7em .3em;letter-spacing:.14em}
+.theme-label .page-title{font-size:4.6em;line-height:.88;font-weight:400;letter-spacing:.01em;text-transform:uppercase;margin-top:.1em}
+.theme-label .page-head{padding-bottom:calc(var(--u)*4);border-bottom:calc(var(--u)*1.2) solid #121212}
+.theme-label .grid th{background:#ffe14a;color:#121212;border-block:calc(var(--u)*.8) solid #121212;font-size:.74em;letter-spacing:.14em}
+.theme-label .grid td{border-bottom:calc(var(--u)*.45) solid #121212;padding:.85em .8em}
+.theme-label .grid td:first-child{font-family:var(--head);font-size:1.7em;font-weight:400;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.theme-label .tab{border-radius:0;font-weight:400;font-size:.9em;letter-spacing:.1em;opacity:.45;border-block:calc(var(--u)*.5) solid var(--paper)}
+.theme-label .tab.on{opacity:1}
+.theme-label .page-foot{border-top:calc(var(--u)*.8) solid #121212;margin-top:calc(var(--u)*2);color:#121212;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.theme-label .notes{border-inline-start:calc(var(--u)*2) solid #ffe14a;padding-inline-start:calc(var(--u)*3)}
+.theme-label .notes li::before{border-radius:0}
+.theme-label .wifi-card{background:#ffe14a;border:calc(var(--u)*1.2) solid #121212;box-shadow:calc(var(--u)*2) calc(var(--u)*2) 0 #121212;color:#121212;transform:rotate(-1.2deg)}
+.theme-label .wifi-label{font-family:var(--head);font-size:3.6em;font-weight:400;text-transform:uppercase;line-height:.9}
+.theme-label .wifi-card dt{color:#121212}
+.theme-label .wifi-card dd{background:#fff;border:calc(var(--u)*.7) solid #121212;border-radius:0;font-family:var(--body)}
+.theme-label .cover-body{align-items:flex-start;text-align:start;justify-content:flex-end;gap:calc(var(--u)*4);padding-bottom:calc(var(--u)*6)}
+.theme-label .cover-art{width:calc(var(--u)*100);margin-bottom:calc(var(--u)*4)}
+.theme-label .cover-kicker{background:#121212;color:#ffe14a;padding:.5em 1em .4em;letter-spacing:.3em}
+.theme-label .cover-title{font-family:var(--head);font-weight:400;font-size:9.4em;line-height:.82;text-transform:uppercase;letter-spacing:.005em}
+.theme-label .cover-sub{font-size:1.25em;font-weight:600;color:var(--ink);max-width:90%}
+.theme-label .cover-address{color:var(--ink);font-weight:600}
+.theme-label .cover-index{justify-content:flex-start;max-width:100%;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.theme-label .cover-index li{border:calc(var(--u)*.7) solid #121212;border-radius:0;background:#ffe14a}
+.theme-label .a-ground{fill:#121212}.theme-label .a-trunk{fill:#121212}.theme-label .a-leaf,.theme-label .a-leaf2{fill:#121212}
+.theme-label .a-wall{fill:#fff;stroke:#121212;stroke-width:3}.theme-label .a-roof{fill:#e0301e;stroke:#121212;stroke-width:3}.theme-label .a-roof-fill{stroke:#121212}
+.theme-label .a-chimney{fill:#121212}.theme-label .a-door{fill:#121212}.theme-label .a-win{fill:#ffe14a;stroke:#121212;stroke-width:3}
+.theme-label .fblock h3{font-size:2.4em;font-weight:400;line-height:.95;text-transform:uppercase;background:#ffe14a;border:0;border-block:calc(var(--u)*.9) solid #121212;padding:.15em .3em .1em;margin-bottom:.2em}
+.theme-label .fblock li{border-bottom:calc(var(--u)*.4) solid #121212;font-weight:600}
+.theme-label .fblock li b{font-family:var(--head);font-weight:400;font-size:1.5em;letter-spacing:.03em}
+
+</style>
+</head>
+<body>
+<article class="page theme-label cover" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<div class="page-body cover-body"><svg class="cover-art" viewBox="0 0 220 150" role="img" aria-label="A small house with a tree">
+<ellipse class="a-ground" cx="110" cy="136" rx="100" ry="9"/>
+<rect class="a-trunk" x="31" y="96" width="6" height="40"/>
+<circle class="a-leaf" cx="34" cy="84" r="22"/><circle class="a-leaf2" cx="24" cy="98" r="14"/>
+<rect class="a-chimney" x="136" y="40" width="12" height="26"/>
+<rect class="a-wall" x="70" y="68" width="100" height="68"/>
+<polygon class="a-roof" points="60,72 120,24 180,72 168,72 120,36 72,72"/>
+<polygon class="a-roof a-roof-fill" points="60,74 120,26 180,74"/>
+<rect class="a-door" x="108" y="100" width="22" height="36" rx="2"/>
+<rect class="a-win" x="80" y="84" width="20" height="20" rx="2"/><rect class="a-win" x="140" y="84" width="20" height="20" rx="2"/>
+<circle class="a-leaf" cx="188" cy="128" r="9"/><circle class="a-leaf2" cx="200" cy="130" r="7"/>
+</svg>
+<p class="cover-kicker">Home binder</p>
+<h1 class="cover-title" dir="auto">The Marlow House</h1>
+<p class="cover-sub" dir="auto">Everything we want to find in a hurry.</p>
+<p class="cover-address" dir="auto">14 Orchard Lane, Fernhill, Example Town</p>
+<ol class="cover-index"><li>Emergency contacts</li><li>Who to call</li><li>Utilities and meters</li><li>Appliances</li><li>Cleaning rota</li><li>Bin days</li><li>Guest Wi-Fi</li><li>House-sitter notes</li><li>Pet care</li><li>Medicine schedule</li><li>Important dates</li></ol></div>
+<footer class="page-foot"><span>Private household information. Keep it at home.</span><span></span></footer></article>
+<article class="page theme-label kind-contacts" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0 on">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 1 of 11</p><h2 class="page-title" dir="auto">Emergency contacts</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Who</th><th>Role</th><th>Phone</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Emergency services</td><td dir="auto">Police, fire, ambulance</td><td dir="auto" class="ph">999</td><td dir="auto"></td></tr><tr><td dir="auto">Alex Marlow</td><td dir="auto">Parent</td><td dir="auto" class="ph">07700 900101</td><td dir="auto">Works until 17:30</td></tr><tr><td dir="auto">Jamie Marlow</td><td dir="auto">Parent</td><td dir="auto" class="ph">07700 900102</td><td dir="auto">Works from home on Fridays</td></tr><tr><td dir="auto">Grandma Rosa</td><td dir="auto">Nearest family</td><td dir="auto" class="ph">07700 900103</td><td dir="auto">Has a spare key</td></tr><tr><td dir="auto">Dr Okafor, Fernhill Surgery</td><td dir="auto">Family doctor</td><td dir="auto" class="ph">020 7946 0111</td><td dir="auto"></td></tr><tr><td dir="auto">Poison advice line</td><td dir="auto">24 hours</td><td dir="auto" class="ph">020 7946 0112</td><td dir="auto"></td></tr><tr><td dir="auto">Neighbour Priya, no. 16</td><td dir="auto">Next door</td><td dir="auto" class="ph">07700 900104</td><td dir="auto"></td></tr></tbody></table><div class="notes"><p dir="auto">Say the address first: 14 Orchard Lane. The front gate sticks, so tell them to use the side path.</p></div></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>2 / 13</span></footer></article>
+<article class="page theme-label kind-services" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1 on">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 2 of 11</p><h2 class="page-title" dir="auto">Who to call</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Name</th><th>Trade</th><th>Phone</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Brightwater Plumbing</td><td dir="auto">Plumber</td><td dir="auto" class="ph">07700 900201</td><td dir="auto">Fixed the boiler in the spring</td></tr><tr><td dir="auto">Sparks and Sons</td><td dir="auto">Electrician</td><td dir="auto" class="ph">07700 900202</td><td dir="auto"></td></tr><tr><td dir="auto">Hearth Heating Services</td><td dir="auto">Boiler service</td><td dir="auto" class="ph">020 7946 0221</td><td dir="auto">Annual visit in September</td></tr><tr><td dir="auto">Quick Key Locksmith</td><td dir="auto">Locksmith</td><td dir="auto" class="ph">07700 900203</td><td dir="auto">Call out at any hour</td></tr><tr><td dir="auto">Green Thumb Gardens</td><td dir="auto">Gardener</td><td dir="auto" class="ph">07700 900204</td><td dir="auto">Every other Tuesday</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>3 / 13</span></footer></article>
+<article class="page theme-label kind-utilities" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2 on">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 3 of 11</p><h2 class="page-title" dir="auto">Utilities and meters</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Utility</th><th>Provider</th><th>Where to find it</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Water stopcock</td><td dir="auto">Example Water</td><td dir="auto">Under the kitchen sink, behind the bleach</td><td dir="auto"></td></tr><tr><td dir="auto">Gas meter</td><td dir="auto">Example Gas</td><td dir="auto">Green box by the front door</td><td dir="auto">Emergency valve is the red lever</td></tr><tr><td dir="auto">Electricity meter</td><td dir="auto">Example Power</td><td dir="auto">Under the stairs</td><td dir="auto">Fuse board is on the left wall</td></tr><tr><td dir="auto">Boiler</td><td dir="auto">Hearth Heating</td><td dir="auto">Airing cupboard, upstairs landing</td><td dir="auto">Pressure should sit near 1.5 bar</td></tr><tr><td dir="auto">Broadband router</td><td dir="auto">Example Fibre</td><td dir="auto">Hall shelf</td><td dir="auto">Switch off and on to reset</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>4 / 13</span></footer></article>
+<article class="page theme-label kind-appliances" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3 on">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 4 of 11</p><h2 class="page-title" dir="auto">Appliances</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Appliance</th><th>Model</th><th>Warranty until</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Dishwasher</td><td dir="auto">Aqua 600 DW</td><td dir="auto">March 2028</td><td dir="auto"></td></tr><tr><td dir="auto">Washing machine</td><td dir="auto">Tumble 8 WM</td><td dir="auto">June 2027</td><td dir="auto">Clean the filter monthly</td></tr><tr><td dir="auto">Fridge freezer</td><td dir="auto">Frost 360 FF</td><td dir="auto">October 2029</td><td dir="auto"></td></tr><tr><td dir="auto">Oven and hob</td><td dir="auto">Hearth Range 90</td><td dir="auto">Expired</td><td dir="auto">Manual is in the kitchen drawer</td></tr><tr><td dir="auto">Vacuum</td><td dir="auto">Swift Stick V2</td><td dir="auto">January 2027</td><td dir="auto"></td></tr><tr><td dir="auto">Boiler</td><td dir="auto">Warmflow 30</td><td dir="auto">September 2030</td><td dir="auto">Service keeps it valid</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>5 / 13</span></footer></article>
+<article class="page theme-label kind-rota" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4 on">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 5 of 11</p><h2 class="page-title" dir="auto">Cleaning rota</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col></colgroup><thead><tr><th>Task</th><th>Who</th><th>When</th></tr></thead><tbody><tr><td dir="auto">Kitchen and bins</td><td dir="auto">Alex</td><td dir="auto">Monday and Thursday</td></tr><tr><td dir="auto">Bathrooms</td><td dir="auto">Jamie</td><td dir="auto">Saturday morning</td></tr><tr><td dir="auto">Hoover downstairs</td><td dir="auto">Diana</td><td dir="auto">Wednesday</td></tr><tr><td dir="auto">Hoover upstairs</td><td dir="auto">Alana</td><td dir="auto">Wednesday</td></tr><tr><td dir="auto">Laundry and bedding</td><td dir="auto">Everyone</td><td dir="auto">Sunday</td></tr><tr><td dir="auto">Water the plants</td><td dir="auto">Miraia</td><td dir="auto">Every other day</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>6 / 13</span></footer></article>
+<article class="page theme-label kind-bins" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5 on">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 6 of 11</p><h2 class="page-title" dir="auto">Bin days</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col style="width:34%"></colgroup><thead><tr><th>Bin</th><th>Day</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Green bin: garden waste</td><td dir="auto">Monday</td><td dir="auto">Every two weeks</td></tr><tr><td dir="auto">Blue bin: recycling</td><td dir="auto">Thursday</td><td dir="auto">Rinse cans and bottles</td></tr><tr><td dir="auto">Grey bin: general waste</td><td dir="auto">Thursday</td><td dir="auto">Alternate weeks with the green bin</td></tr><tr><td dir="auto">Food caddy</td><td dir="auto">Thursday</td><td dir="auto">Liners are in the drawer by the kettle</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>7 / 13</span></footer></article>
+<article class="page theme-label kind-wifi" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0 on">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 7 of 11</p><h2 class="page-title" dir="auto">Guest Wi-Fi</h2></header>
+<div class="page-body"><div class="wifi-card"><svg viewBox="0 0 52 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M4 16a31 31 0 0 1 44 0"/><path d="M12 25a19 19 0 0 1 28 0"/><path d="M20 34a8 8 0 0 1 12 0"/><circle cx="26" cy="41" r="1.5" fill="currentColor"/></svg><p class="wifi-label">Guest Wi-Fi</p><dl><dt>Network</dt><dd dir="auto">Marlow-Guest</dd><dt>Password</dt><dd dir="auto">welcome-home-2026</dd></dl></div><p class="cut">Cut along the card edge and leave it where guests can see it.</p><div class="notes"><p dir="auto">The guest network reaches the internet only. The family network has a different name.</p></div></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>8 / 13</span></footer></article>
+<article class="page theme-label kind-sitter" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1 on">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 8 of 11</p><h2 class="page-title" dir="auto">House-sitter notes</h2></header>
+<div class="page-body"><div class="sitter"><p dir="auto">Thank you for looking after the house.</p>
+<ul><li dir="auto">Lock the side gate each night</li><li dir="auto">The back door key hangs inside the pantry</li><li dir="auto">The heating comes on at 06:30 and goes off at 22:00</li><li dir="auto">Post goes on the hall table</li></ul>
+<p dir="auto">Please do not open the attic. The loft hatch sticks.</p>
+<p dir="auto">If anything feels wrong, call Alex first, then Grandma Rosa.</p></div></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>9 / 13</span></footer></article>
+<article class="page theme-label kind-pets" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2 on">Pets</span><span class="tab t3">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 9 of 11</p><h2 class="page-title" dir="auto">Pet care</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col style="width:34%"></colgroup><thead><tr><th>Pet</th><th>Feeding</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Biscuit, the beagle</td><td dir="auto">Two scoops at 07:30 and 17:30</td><td dir="auto">Walk twice a day. Pulls on the lead near the park.</td></tr><tr><td dir="auto">Pepper, the cat</td><td dir="auto">One sachet at 08:00 and 18:00</td><td dir="auto">Indoor cat. Keep the back door shut.</td></tr><tr><td dir="auto">Two goldfish</td><td dir="auto">A pinch each morning</td><td dir="auto">Do not overfeed</td></tr></tbody></table><div class="notes"><p dir="auto">The vet is Fernhill Animal Clinic, 020 7946 0113.</p></div></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>10 / 13</span></footer></article>
+<article class="page theme-label kind-medicine" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3 on">Medicine</span><span class="tab t4">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 10 of 11</p><h2 class="page-title" dir="auto">Medicine schedule</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col></colgroup><thead><tr><th>Who</th><th>Medicine</th><th>When</th></tr></thead><tbody><tr><td dir="auto">Grandpa Leo</td><td dir="auto">Blood pressure tablet</td><td dir="auto">Morning with breakfast</td></tr><tr><td dir="auto">Grandpa Leo</td><td dir="auto">Vitamin D</td><td dir="auto">Morning, with the tablet</td></tr><tr><td dir="auto">Alana</td><td dir="auto">Allergy tablet</td><td dir="auto">Evening, in pollen season</td></tr><tr><td dir="auto">Biscuit</td><td dir="auto">Joint chew</td><td dir="auto">After the evening meal</td></tr></tbody></table><div class="notes"><p dir="auto">This list is the family&#39;s own reminder. It is not medical advice. Ask the surgery about any change.</p></div></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>11 / 13</span></footer></article>
+<article class="page theme-label kind-dates" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Who to call</span><span class="tab t2">Utilities</span><span class="tab t3">Appliances</span><span class="tab t4">Rota</span><span class="tab t5">Bins</span><span class="tab t0">Wi-Fi</span><span class="tab t1">House-sitter</span><span class="tab t2">Pets</span><span class="tab t3">Medicine</span><span class="tab t4 on">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 11 of 11</p><h2 class="page-title" dir="auto">Important dates</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col></colgroup><thead><tr><th>What</th><th>When</th></tr></thead><tbody><tr><td dir="auto">Boiler service</td><td dir="auto">September, every year</td></tr><tr><td dir="auto">Home insurance renewal</td><td dir="auto">14 November</td></tr><tr><td dir="auto">Council tax, first payment</td><td dir="auto">1 April</td></tr><tr><td dir="auto">Diana&#39;s birthday</td><td dir="auto">3 June</td></tr><tr><td dir="auto">Alana&#39;s birthday</td><td dir="auto">21 August</td></tr><tr><td dir="auto">Miraia&#39;s birthday</td><td dir="auto">9 December</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">The Marlow House</span><span>12 / 13</span></footer></article>
+<article class="page theme-label fridge" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="page-head"><p class="page-kicker">Fridge page</p><h2 class="page-title" dir="auto">The Marlow House</h2></header>
+<div class="page-body"><div class="fridge-grid"><section class="fblock"><h3 dir="auto">Call first</h3><ul><li><span dir="auto">Emergency services<small>Police, fire, ambulance</small></span><b dir="auto">999</b></li><li><span dir="auto">Alex Marlow<small>Parent</small></span><b dir="auto">07700 900101</b></li><li><span dir="auto">Jamie Marlow<small>Parent</small></span><b dir="auto">07700 900102</b></li><li><span dir="auto">Grandma Rosa<small>Nearest family</small></span><b dir="auto">07700 900103</b></li><li><span dir="auto">Dr Okafor, Fernhill Surgery<small>Family doctor</small></span><b dir="auto">020 7946 0111</b></li><li><span dir="auto">Poison advice line<small>24 hours</small></span><b dir="auto">020 7946 0112</b></li></ul></section><section class="fblock"><h3 dir="auto">Bin days</h3><ul><li><span dir="auto">Green bin: garden waste<small>Every two weeks</small></span><b dir="auto">Monday</b></li><li><span dir="auto">Blue bin: recycling<small>Rinse cans and bottles</small></span><b dir="auto">Thursday</b></li><li><span dir="auto">Grey bin: general waste<small>Alternate weeks with the green bin</small></span><b dir="auto">Thursday</b></li><li><span dir="auto">Food caddy<small>Liners are in the drawer by the kettle</small></span><b dir="auto">Thursday</b></li></ul></section><section class="fblock"><h3 dir="auto">This week</h3><ul><li><span dir="auto">Kitchen and bins<small>Monday and Thursday</small></span><b dir="auto">Alex</b></li><li><span dir="auto">Bathrooms<small>Saturday morning</small></span><b dir="auto">Jamie</b></li><li><span dir="auto">Hoover downstairs<small>Wednesday</small></span><b dir="auto">Diana</b></li><li><span dir="auto">Hoover upstairs<small>Wednesday</small></span><b dir="auto">Alana</b></li><li><span dir="auto">Laundry and bedding<small>Sunday</small></span><b dir="auto">Everyone</b></li><li><span dir="auto">Water the plants<small>Every other day</small></span><b dir="auto">Miraia</b></li></ul></section><section class="fblock"><h3 dir="auto">Dates to know</h3><ul><li><span dir="auto">Boiler service</span><b dir="auto">September, every year</b></li><li><span dir="auto">Home insurance renewal</span><b dir="auto">14 November</b></li><li><span dir="auto">Council tax, first payment</span><b dir="auto">1 April</b></li><li><span dir="auto">Diana&#39;s birthday</span><b dir="auto">3 June</b></li><li><span dir="auto">Alana&#39;s birthday</span><b dir="auto">21 August</b></li></ul></section></div></div>
+<footer class="page-foot"><span>Pin this page where everyone can see it.</span><span>13 / 13</span></footer></article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(c){var b=c.querySelector('.page-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

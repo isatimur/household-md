@@ -1,0 +1,56 @@
+{
+  "title": "Rosa and Leo's House",
+  "subtitle": "For the family, the carers and the neighbours.",
+  "address": "2 Chestnut Close, Example Town",
+  "theme": "almanac",
+  "paper": "letter",
+  "lang": "en",
+  "sections": [
+    {
+      "kind": "contacts",
+      "items": [
+        { "name": "Emergency services", "role": "Police, fire, ambulance", "phone": "999" },
+        { "name": "Alex Marlow", "role": "Son", "phone": "07700 900101" },
+        { "name": "Dr Okafor, Fernhill Surgery", "role": "Family doctor", "phone": "020 7946 0111" },
+        { "name": "Fernhill Pharmacy", "role": "Prescriptions", "phone": "020 7946 0511", "notes": "Delivers on Wednesdays" },
+        { "name": "Mr Bell", "role": "Neighbour, no. 4", "phone": "07700 900501" }
+      ]
+    },
+    {
+      "kind": "medicine",
+      "items": [
+        { "who": "Leo", "medicine": "Blood pressure tablet", "schedule": "Morning with breakfast" },
+        { "who": "Leo", "medicine": "Vitamin D", "schedule": "Morning" },
+        { "who": "Rosa", "medicine": "Thyroid tablet", "schedule": "Before breakfast, on an empty stomach" },
+        { "who": "Rosa", "medicine": "Eye drops", "schedule": "Night, one drop each eye" }
+      ],
+      "notes": "This is the family's own list. Ask the surgery before any change."
+    },
+    {
+      "kind": "services",
+      "items": [
+        { "name": "Reliable Roofing", "role": "Roofer", "phone": "07700 900502" },
+        { "name": "Hearth Heating Services", "role": "Boiler service", "phone": "020 7946 0221", "notes": "Booked each September" },
+        { "name": "Handy Hands", "role": "Odd jobs", "phone": "07700 900503", "notes": "Ask for Dev" }
+      ]
+    },
+    {
+      "kind": "appliances",
+      "items": [
+        { "name": "Stairlift", "model": "Glide 200", "warranty": "May 2027", "notes": "Annual check in May" },
+        { "name": "Washing machine", "model": "Tumble 7 WM", "warranty": "April 2026" },
+        { "name": "Boiler", "model": "Warmflow 24", "warranty": "Expired" },
+        { "name": "Walk-in shower", "model": "Calm Cabin 90", "warranty": "August 2031" }
+      ]
+    },
+    {
+      "kind": "dates",
+      "items": [
+        { "label": "Boiler service", "date": "September" },
+        { "label": "Flu jab", "date": "October" },
+        { "label": "Stairlift check", "date": "May" },
+        { "label": "Rosa and Leo's anniversary", "date": "12 July" }
+      ]
+    }
+  ]
+}

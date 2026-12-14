@@ -1,0 +1,62 @@
+{
+  "title": "Flat 3B",
+  "subtitle": "Two people, one landlord, a lot of stairs.",
+  "address": "3B Canal Walk, Example City",
+  "theme": "blueprint",
+  "paper": "a4",
+  "lang": "en",
+  "sections": [
+    {
+      "kind": "contacts",
+      "items": [
+        { "name": "Emergency services", "role": "Police, fire, ambulance", "phone": "999" },
+        { "name": "Noor Haddad", "role": "Flatmate", "phone": "07700 900301" },
+        { "name": "Sam Whitlock", "role": "Flatmate", "phone": "07700 900302" },
+        { "name": "Canal Lettings", "role": "Landlord's agent", "phone": "020 7946 0311", "notes": "Weekdays 09:00 to 17:00" },
+        { "name": "Out of hours repairs", "role": "Landlord's line", "phone": "020 7946 0312" }
+      ]
+    },
+    {
+      "kind": "utilities",
+      "items": [
+        { "name": "Stopcock", "provider": "Example Water", "location": "Cupboard in the bathroom" },
+        { "name": "Electricity meter", "provider": "Example Power", "location": "Shared hall, ground floor", "notes": "Flat 3B is the top meter" },
+        { "name": "Gas shut-off", "provider": "Example Gas", "location": "Beside the boiler in the kitchen" },
+        { "name": "Fuse box", "provider": "Landlord", "location": "Above the front door" }
+      ]
+    },
+    {
+      "kind": "rota",
+      "title": "Chores",
+      "items": [
+        { "task": "Kitchen deep clean", "who": "Noor", "when": "First weekend of the month" },
+        { "task": "Bathroom", "who": "Sam", "when": "Every Saturday" },
+        { "task": "Bins out", "who": "Whoever is first", "when": "Sunday night" },
+        { "task": "Fridge sweep", "who": "Both", "when": "Friday" }
+      ]
+    },
+    {
+      "kind": "bins",
+      "items": [
+        { "name": "Recycling", "day": "Tuesday", "notes": "Boxes flat, please" },
+        { "name": "General waste", "day": "Friday" },
+        { "name": "Glass", "day": "First Tuesday of the month" }
+      ]
+    },
+    {
+      "kind": "wifi",
+      "network": "CanalWalk-3B",
+      "password": "fresh-pastry-77",
+      "notes": "Friends can use this one. Please do not share it on."
+    },
+    {
+      "kind": "dates",
+      "items": [
+        { "label": "Rent due", "date": "1st of each month" },
+        { "label": "Tenancy review", "date": "30 June" },
+        { "label": "Boiler check", "date": "February" },
+        { "label": "Noor's birthday", "date": "17 May" }
+      ]
+    }
+  ]
+}

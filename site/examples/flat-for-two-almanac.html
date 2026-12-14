@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Flat 3B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,500..700&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdad4;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.page{--u:calc(var(--k)*1mm);position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  padding:calc(var(--u)*17) calc(var(--u)*24) calc(var(--u)*11) calc(var(--u)*19);background:var(--paper);color:var(--ink);font-family:var(--body);
+  font-size:calc(var(--k)*var(--scale,1)*13pt);line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:anywhere}
+.page-head{flex:none;margin-bottom:calc(var(--u)*7)}
+.page-kicker{font-size:.66em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.5em}
+.page-title{font-family:var(--head);font-size:2.5em;line-height:1.04;color:var(--head-ink,var(--ink))}
+.page-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.page-foot{flex:none;display:flex;justify-content:space-between;gap:1em;padding-top:calc(var(--u)*3);font-size:.62em;color:var(--muted)}
+.tabs{position:absolute;top:calc(var(--u)*17);inset-inline-end:0;display:flex;flex-direction:column;align-items:flex-end;gap:calc(var(--u)*1.8)}
+.tab{--tc:var(--t0);writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;width:calc(var(--u)*9);height:calc(var(--u)*17);
+  font-family:var(--head);font-size:.6em;font-weight:700;line-height:1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;color:var(--tab-ink,#fff);
+  background:var(--tc);border-radius:calc(var(--u)*2.4) 0 0 calc(var(--u)*2.4);opacity:.5;overflow:hidden}
+.tab.on{width:calc(var(--u)*13);opacity:1}
+[dir=rtl] .tab{border-radius:0 calc(var(--u)*2.4) calc(var(--u)*2.4) 0}
+.t1{--tc:var(--t1)}.t2{--tc:var(--t2)}.t3{--tc:var(--t3)}.t4{--tc:var(--t4)}.t5{--tc:var(--t5)}
+.grid{width:100%;border-collapse:collapse;table-layout:fixed}
+.grid th{text-align:start;font-size:.7em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.6em .8em}
+.grid td{padding:.85em .8em;vertical-align:top}
+.grid td:first-child{font-weight:700}
+.grid td.ph{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.notes{margin-top:calc(var(--u)*6);font-size:.95em}
+.notes p+p,.notes p+ul,.notes ul+p,.notes ul+ul{margin-top:.7em}
+.notes ul{list-style:none}
+.notes li{position:relative;padding-inline-start:1.3em}
+.notes li::before{content:"";position:absolute;inset-inline-start:.1em;top:.6em;width:.45em;height:.45em;border-radius:50%;background:var(--accent)}
+.sitter{font-size:1.12em;line-height:1.55}
+.wifi-card{position:relative;width:78%;margin:calc(var(--u)*6) auto calc(var(--u)*4);padding:calc(var(--u)*9) calc(var(--u)*10)}
+.wifi-card svg{width:calc(var(--u)*13);height:calc(var(--u)*11);display:block;margin-bottom:calc(var(--u)*3)}
+.wifi-label{font-family:var(--head);font-size:1.9em;line-height:1.05;margin-bottom:calc(var(--u)*5)}
+.wifi-card dl{display:grid;grid-template-columns:max-content 1fr;gap:calc(var(--u)*3.2) calc(var(--u)*5);align-items:center}
+.wifi-card dt{font-size:.72em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wifi-card dd{font-family:var(--mono,var(--body));font-size:1.35em;font-weight:700;padding:.3em .7em;background:var(--chip,rgba(0,0,0,.06));border-radius:.5em;width:fit-content;max-width:100%}
+.cut{text-align:center;font-size:.72em;color:var(--muted);letter-spacing:.04em}
+.cover-body{display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:calc(var(--u)*5)}
+.cover-art{width:calc(var(--u)*92);height:auto;display:block}
+.cover-kicker{font-size:.78em;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.cover-title{font-family:var(--head);font-size:4.1em;line-height:1;color:var(--head-ink,var(--ink));max-width:100%}
+.cover-sub{font-size:1.3em;max-width:80%;color:var(--muted)}
+.cover-address{font-size:.9em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cover-index{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5em .6em;max-width:86%;font-size:.8em}
+.cover-index li{padding:.3em .9em;border-radius:2em;border:1px solid var(--rule);color:var(--ink)}
+.fridge-grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*7) calc(var(--u)*8);align-content:start}
+.fblock h3{font-family:var(--head);font-size:1.45em;line-height:1.1;margin-bottom:.5em;padding-bottom:.3em;border-bottom:2px solid var(--accent)}
+.fblock ul{list-style:none}
+.fblock li{display:flex;justify-content:space-between;gap:.8em;align-items:baseline;padding:.42em 0;border-bottom:1px dotted var(--rule);font-size:1.02em}
+.fblock li b{font-weight:800;text-align:end;white-space:nowrap}
+.fblock li span{min-width:0}
+.fblock li small{display:block;font-size:.76em;color:var(--muted)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.preview .pair{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-almanac{--paper:#fcfbf7;--ink:#1c2740;--accent:#a07a2c;--muted:#6a7186;--rule:#d6cdb4;--chip:#f3edda;
+  --head:"Playfair Display","Bodoni 72",Didot,Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;--body:"Libre Baskerville",Baskerville,Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;
+  --t0:#1c2740;--t1:#7b2d3b;--t2:#a07a2c;--t3:#2f5d50;--t4:#4a4f7a;--t5:#8a5a2b;
+  font-size:calc(var(--k)*var(--scale,1)*12.2pt)}
+.theme-almanac::before{content:"";position:absolute;inset:calc(var(--u)*7) calc(var(--u)*12) calc(var(--u)*7) calc(var(--u)*7);border:calc(var(--u)*.35) solid var(--ink);outline:calc(var(--u)*.3) solid var(--accent);outline-offset:calc(var(--u)*-1.6);pointer-events:none}
+.theme-almanac .page-head{text-align:center;padding-bottom:calc(var(--u)*5)}
+.theme-almanac .page-head::after{content:"\2766";display:block;margin-top:.6em;color:var(--accent);font-size:1.2em}
+.theme-almanac .page-kicker{font-family:var(--body);font-style:italic;text-transform:none;letter-spacing:.06em;font-size:.82em;font-weight:400;color:var(--accent)}
+.theme-almanac .page-title{font-weight:700;font-size:2.7em;letter-spacing:.005em}
+.theme-almanac .grid th{font-family:var(--head);font-size:.78em;letter-spacing:.14em;border-top:calc(var(--u)*.5) double var(--ink);border-bottom:calc(var(--u)*.35) solid var(--ink);text-align:start;color:var(--ink)}
+.theme-almanac .grid td{border-bottom:1px solid var(--rule);line-height:1.38}
+.theme-almanac .grid td:first-child{font-family:var(--head);font-weight:700;font-size:1.05em}
+.theme-almanac .grid tbody tr:nth-child(even) td{background:#f7f3e6}
+.theme-almanac .tab{font-family:var(--head);border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,.5em 50%)}
+.theme-almanac .wifi-card{background:#fff;border:calc(var(--u)*.4) solid var(--ink);outline:calc(var(--u)*.35) solid var(--accent);outline-offset:calc(var(--u)*-2.2);text-align:center;color:var(--accent)}
+.theme-almanac .wifi-card svg{margin-inline:auto}
+.theme-almanac .wifi-card dl{grid-template-columns:1fr;justify-items:center;gap:calc(var(--u)*1.2)}
+.theme-almanac .wifi-card dt{margin-top:calc(var(--u)*2)}
+.theme-almanac .wifi-card dd{background:none;border-bottom:1px solid var(--ink);border-radius:0;font-family:var(--head);color:var(--ink)}
+.theme-almanac .wifi-label{color:var(--ink);font-style:italic}
+.theme-almanac.cover::before{inset:calc(var(--u)*9) calc(var(--u)*14) calc(var(--u)*9) calc(var(--u)*9)}
+.theme-almanac .cover-title{font-weight:700;font-size:3.9em;letter-spacing:-.005em}
+.theme-almanac .cover-kicker{font-family:var(--head);letter-spacing:.42em}
+.theme-almanac .cover-sub{font-style:italic;font-size:1.15em}
+.theme-almanac .cover-index li{border:0;border-radius:0;padding:.15em .3em;font-style:italic}
+.theme-almanac .cover-index li+li::before{content:"\00b7";margin-inline-end:.7em;color:var(--accent)}
+.theme-almanac .a-ground{fill:none;stroke:var(--accent);stroke-width:1.2}.theme-almanac .a-trunk{fill:none;stroke:var(--ink);stroke-width:2}
+.theme-almanac .a-leaf,.theme-almanac .a-leaf2,.theme-almanac .a-wall,.theme-almanac .a-door,.theme-almanac .a-win,.theme-almanac .a-chimney{fill:var(--paper);stroke:var(--ink);stroke-width:1.8}
+.theme-almanac .a-roof{fill:var(--accent);stroke:var(--ink);stroke-width:1.4}.theme-almanac .a-roof-fill{fill:var(--paper)}
+.theme-almanac .fblock h3{font-style:italic;border-bottom:calc(var(--u)*.35) double var(--ink)}
+.theme-almanac .fblock li b{font-family:var(--head)}
+.theme-almanac .fridge .page-head{text-align:start}
+
+</style>
+</head>
+<body>
+<article class="page theme-almanac cover" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2">Rota</span><span class="tab t3">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<div class="page-body cover-body"><svg class="cover-art" viewBox="0 0 220 150" role="img" aria-label="A small house with a tree">
+<ellipse class="a-ground" cx="110" cy="136" rx="100" ry="9"/>
+<rect class="a-trunk" x="31" y="96" width="6" height="40"/>
+<circle class="a-leaf" cx="34" cy="84" r="22"/><circle class="a-leaf2" cx="24" cy="98" r="14"/>
+<rect class="a-chimney" x="136" y="40" width="12" height="26"/>
+<rect class="a-wall" x="70" y="68" width="100" height="68"/>
+<polygon class="a-roof" points="60,72 120,24 180,72 168,72 120,36 72,72"/>
+<polygon class="a-roof a-roof-fill" points="60,74 120,26 180,74"/>
+<rect class="a-door" x="108" y="100" width="22" height="36" rx="2"/>
+<rect class="a-win" x="80" y="84" width="20" height="20" rx="2"/><rect class="a-win" x="140" y="84" width="20" height="20" rx="2"/>
+<circle class="a-leaf" cx="188" cy="128" r="9"/><circle class="a-leaf2" cx="200" cy="130" r="7"/>
+</svg>
+<p class="cover-kicker">Home binder</p>
+<h1 class="cover-title" dir="auto">Flat 3B</h1>
+<p class="cover-sub" dir="auto">Two people, one landlord, a lot of stairs.</p>
+<p class="cover-address" dir="auto">3B Canal Walk, Example City</p>
+<ol class="cover-index"><li>Emergency contacts</li><li>Utilities and meters</li><li>Chores</li><li>Bin days</li><li>Guest Wi-Fi</li><li>Important dates</li></ol></div>
+<footer class="page-foot"><span>Private household information. Keep it at home.</span><span></span></footer></article>
+<article class="page theme-almanac kind-contacts" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0 on">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2">Rota</span><span class="tab t3">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 1 of 6</p><h2 class="page-title" dir="auto">Emergency contacts</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Who</th><th>Role</th><th>Phone</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Emergency services</td><td dir="auto">Police, fire, ambulance</td><td dir="auto" class="ph">999</td><td dir="auto"></td></tr><tr><td dir="auto">Noor Haddad</td><td dir="auto">Flatmate</td><td dir="auto" class="ph">07700 900301</td><td dir="auto"></td></tr><tr><td dir="auto">Sam Whitlock</td><td dir="auto">Flatmate</td><td dir="auto" class="ph">07700 900302</td><td dir="auto"></td></tr><tr><td dir="auto">Canal Lettings</td><td dir="auto">Landlord&#39;s agent</td><td dir="auto" class="ph">020 7946 0311</td><td dir="auto">Weekdays 09:00 to 17:00</td></tr><tr><td dir="auto">Out of hours repairs</td><td dir="auto">Landlord&#39;s line</td><td dir="auto" class="ph">020 7946 0312</td><td dir="auto"></td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>2 / 8</span></footer></article>
+<article class="page theme-almanac kind-utilities" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1 on">Utilities</span><span class="tab t2">Rota</span><span class="tab t3">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 2 of 6</p><h2 class="page-title" dir="auto">Utilities and meters</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Utility</th><th>Provider</th><th>Where to find it</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Stopcock</td><td dir="auto">Example Water</td><td dir="auto">Cupboard in the bathroom</td><td dir="auto"></td></tr><tr><td dir="auto">Electricity meter</td><td dir="auto">Example Power</td><td dir="auto">Shared hall, ground floor</td><td dir="auto">Flat 3B is the top meter</td></tr><tr><td dir="auto">Gas shut-off</td><td dir="auto">Example Gas</td><td dir="auto">Beside the boiler in the kitchen</td><td dir="auto"></td></tr><tr><td dir="auto">Fuse box</td><td dir="auto">Landlord</td><td dir="auto">Above the front door</td><td dir="auto"></td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>3 / 8</span></footer></article>
+<article class="page theme-almanac kind-rota" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2 on">Rota</span><span class="tab t3">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 3 of 6</p><h2 class="page-title" dir="auto">Chores</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col></colgroup><thead><tr><th>Task</th><th>Who</th><th>When</th></tr></thead><tbody><tr><td dir="auto">Kitchen deep clean</td><td dir="auto">Noor</td><td dir="auto">First weekend of the month</td></tr><tr><td dir="auto">Bathroom</td><td dir="auto">Sam</td><td dir="auto">Every Saturday</td></tr><tr><td dir="auto">Bins out</td><td dir="auto">Whoever is first</td><td dir="auto">Sunday night</td></tr><tr><td dir="auto">Fridge sweep</td><td dir="auto">Both</td><td dir="auto">Friday</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>4 / 8</span></footer></article>
+<article class="page theme-almanac kind-bins" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2">Rota</span><span class="tab t3 on">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 4 of 6</p><h2 class="page-title" dir="auto">Bin days</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col style="width:34%"></colgroup><thead><tr><th>Bin</th><th>Day</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Recycling</td><td dir="auto">Tuesday</td><td dir="auto">Boxes flat, please</td></tr><tr><td dir="auto">General waste</td><td dir="auto">Friday</td><td dir="auto"></td></tr><tr><td dir="auto">Glass</td><td dir="auto">First Tuesday of the month</td><td dir="auto"></td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>5 / 8</span></footer></article>
+<article class="page theme-almanac kind-wifi" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2">Rota</span><span class="tab t3">Bins</span><span class="tab t4 on">Wi-Fi</span><span class="tab t5">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 5 of 6</p><h2 class="page-title" dir="auto">Guest Wi-Fi</h2></header>
+<div class="page-body"><div class="wifi-card"><svg viewBox="0 0 52 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M4 16a31 31 0 0 1 44 0"/><path d="M12 25a19 19 0 0 1 28 0"/><path d="M20 34a8 8 0 0 1 12 0"/><circle cx="26" cy="41" r="1.5" fill="currentColor"/></svg><p class="wifi-label">Guest Wi-Fi</p><dl><dt>Network</dt><dd dir="auto">CanalWalk-3B</dd><dt>Password</dt><dd dir="auto">fresh-pastry-77</dd></dl></div><p class="cut">Cut along the card edge and leave it where guests can see it.</p><div class="notes"><p dir="auto">Friends can use this one. Please do not share it on.</p></div></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>6 / 8</span></footer></article>
+<article class="page theme-almanac kind-dates" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Contacts</span><span class="tab t1">Utilities</span><span class="tab t2">Rota</span><span class="tab t3">Bins</span><span class="tab t4">Wi-Fi</span><span class="tab t5 on">Dates</span></nav>
+<header class="page-head"><p class="page-kicker">Section 6 of 6</p><h2 class="page-title" dir="auto">Important dates</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col></colgroup><thead><tr><th>What</th><th>When</th></tr></thead><tbody><tr><td dir="auto">Rent due</td><td dir="auto">1st of each month</td></tr><tr><td dir="auto">Tenancy review</td><td dir="auto">30 June</td></tr><tr><td dir="auto">Boiler check</td><td dir="auto">February</td></tr><tr><td dir="auto">Noor&#39;s birthday</td><td dir="auto">17 May</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Flat 3B</span><span>7 / 8</span></footer></article>
+<article class="page theme-almanac fridge" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="page-head"><p class="page-kicker">Fridge page</p><h2 class="page-title" dir="auto">Flat 3B</h2></header>
+<div class="page-body"><div class="fridge-grid"><section class="fblock"><h3 dir="auto">Call first</h3><ul><li><span dir="auto">Emergency services<small>Police, fire, ambulance</small></span><b dir="auto">999</b></li><li><span dir="auto">Noor Haddad<small>Flatmate</small></span><b dir="auto">07700 900301</b></li><li><span dir="auto">Sam Whitlock<small>Flatmate</small></span><b dir="auto">07700 900302</b></li><li><span dir="auto">Canal Lettings<small>Landlord&#39;s agent</small></span><b dir="auto">020 7946 0311</b></li><li><span dir="auto">Out of hours repairs<small>Landlord&#39;s line</small></span><b dir="auto">020 7946 0312</b></li></ul></section><section class="fblock"><h3 dir="auto">Bin days</h3><ul><li><span dir="auto">Recycling<small>Boxes flat, please</small></span><b dir="auto">Tuesday</b></li><li><span dir="auto">General waste</span><b dir="auto">Friday</b></li><li><span dir="auto">Glass</span><b dir="auto">First Tuesday of the month</b></li></ul></section><section class="fblock"><h3 dir="auto">Chores</h3><ul><li><span dir="auto">Kitchen deep clean<small>First weekend of the month</small></span><b dir="auto">Noor</b></li><li><span dir="auto">Bathroom<small>Every Saturday</small></span><b dir="auto">Sam</b></li><li><span dir="auto">Bins out<small>Sunday night</small></span><b dir="auto">Whoever is first</b></li><li><span dir="auto">Fridge sweep<small>Friday</small></span><b dir="auto">Both</b></li></ul></section><section class="fblock"><h3 dir="auto">Dates to know</h3><ul><li><span dir="auto">Rent due</span><b dir="auto">1st of each month</b></li><li><span dir="auto">Tenancy review</span><b dir="auto">30 June</b></li><li><span dir="auto">Boiler check</span><b dir="auto">February</b></li><li><span dir="auto">Noor&#39;s birthday</span><b dir="auto">17 May</b></li></ul></section></div></div>
+<footer class="page-foot"><span>Pin this page where everyone can see it.</span><span>8 / 8</span></footer></article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(c){var b=c.querySelector('.page-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

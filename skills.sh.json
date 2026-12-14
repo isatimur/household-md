@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Household",
+      "description": "Give your agent your household details, get a printed home binder.",
+      "skills": ["household-md"]
+    }
+  ]
+}

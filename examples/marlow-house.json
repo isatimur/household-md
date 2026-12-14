@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/household-md/main/schema/household-md.schema.json",
+  "title": "The Marlow House",
+  "subtitle": "Everything we want to find in a hurry.",
+  "address": "14 Orchard Lane, Fernhill, Example Town",
+  "theme": "calm",
+  "paper": "a4",
+  "lang": "en",
+  "sections": [
+    {
+      "kind": "contacts",
+      "items": [
+        { "name": "Emergency services", "role": "Police, fire, ambulance", "phone": "999" },
+        { "name": "Alex Marlow", "role": "Parent", "phone": "07700 900101", "notes": "Works until 17:30" },
+        { "name": "Jamie Marlow", "role": "Parent", "phone": "07700 900102", "notes": "Works from home on Fridays" },
+        { "name": "Grandma Rosa", "role": "Nearest family", "phone": "07700 900103", "notes": "Has a spare key" },
+        { "name": "Dr Okafor, Fernhill Surgery", "role": "Family doctor", "phone": "020 7946 0111" },
+        { "name": "Poison advice line", "role": "24 hours", "phone": "020 7946 0112" },
+        { "name": "Neighbour Priya, no. 16", "role": "Next door", "phone": "07700 900104" }
+      ],
+      "notes": "Say the address first: 14 Orchard Lane. The front gate sticks, so tell them to use the side path."
+    },
+    {
+      "kind": "services",
+      "items": [
+        { "name": "Brightwater Plumbing", "role": "Plumber", "phone": "07700 900201", "notes": "Fixed the boiler in the spring" },
+        { "name": "Sparks and Sons", "role": "Electrician", "phone": "07700 900202" },
+        { "name": "Hearth Heating Services", "role": "Boiler service", "phone": "020 7946 0221", "notes": "Annual visit in September" },
+        { "name": "Quick Key Locksmith", "role": "Locksmith", "phone": "07700 900203", "notes": "Call out at any hour" },
+        { "name": "Green Thumb Gardens", "role": "Gardener", "phone": "07700 900204", "notes": "Every other Tuesday" }
+      ]
+    },
+    {
+      "kind": "utilities",
+      "items": [
+        { "name": "Water stopcock", "provider": "Example Water", "location": "Under the kitchen sink, behind the bleach" },
+        { "name": "Gas meter", "provider": "Example Gas", "location": "Green box by the front door", "notes": "Emergency valve is the red lever" },
+        { "name": "Electricity meter", "provider": "Example Power", "location": "Under the stairs", "notes": "Fuse board is on the left wall" },
+        { "name": "Boiler", "provider": "Hearth Heating", "location": "Airing cupboard, upstairs landing", "notes": "Pressure should sit near 1.5 bar" },
+        { "name": "Broadband router", "provider": "Example Fibre", "location": "Hall shelf", "notes": "Switch off and on to reset" }
+      ]
+    },
+    {
+      "kind": "appliances",
+      "items": [
+        { "name": "Dishwasher", "model": "Aqua 600 DW", "warranty": "March 2028" },
+        { "name": "Washing machine", "model": "Tumble 8 WM", "warranty": "June 2027", "notes": "Clean the filter monthly" },
+        { "name": "Fridge freezer", "model": "Frost 360 FF", "warranty": "October 2029" },
+        { "name": "Oven and hob", "model": "Hearth Range 90", "warranty": "Expired", "notes": "Manual is in the kitchen drawer" },
+        { "name": "Vacuum", "model": "Swift Stick V2", "warranty": "January 2027" },
+        { "name": "Boiler", "model": "Warmflow 30", "warranty": "September 2030", "notes": "Service keeps it valid" }
+      ]
+    },
+    {
+      "kind": "rota",
+      "items": [
+        { "task": "Kitchen and bins", "who": "Alex", "when": "Monday and Thursday" },
+        { "task": "Bathrooms", "who": "Jamie", "when": "Saturday morning" },
+        { "task": "Hoover downstairs", "who": "Diana", "when": "Wednesday" },
+        { "task": "Hoover upstairs", "who": "Alana", "when": "Wednesday" },
+        { "task": "Laundry and bedding", "who": "Everyone", "when": "Sunday" },
+        { "task": "Water the plants", "who": "Miraia", "when": "Every other day" }
+      ]
+    },
+    {
+      "kind": "bins",
+      "items": [
+        { "name": "Green bin: garden waste", "day": "Monday", "notes": "Every two weeks" },
+        { "name": "Blue bin: recycling", "day": "Thursday", "notes": "Rinse cans and bottles" },
+        { "name": "Grey bin: general waste", "day": "Thursday", "notes": "Alternate weeks with the green bin" },
+        { "name": "Food caddy", "day": "Thursday", "notes": "Liners are in the drawer by the kettle" }
+      ]
+    },
+    {
+      "kind": "wifi",
+      "network": "Marlow-Guest",
+      "password": "welcome-home-2026",
+      "notes": "The guest network reaches the internet only. The family network has a different name."
+    },
+    {
+      "kind": "sitter",
+      "title": "House-sitter notes",
+      "notes": "Thank you for looking after the house.\n\n- Lock the side gate each night\n- The back door key hangs inside the pantry\n- The heating comes on at 06:30 and goes off at 22:00\n- Post goes on the hall table\n\nPlease do not open the attic. The loft hatch sticks.\n\nIf anything feels wrong, call Alex first, then Grandma Rosa."
+    },
+    {
+      "kind": "pets",
+      "items": [
+        { "name": "Biscuit, the beagle", "feeding": "Two scoops at 07:30 and 17:30", "notes": "Walk twice a day. Pulls on the lead near the park." },
+        { "name": "Pepper, the cat", "feeding": "One sachet at 08:00 and 18:00", "notes": "Indoor cat. Keep the back door shut." },
+        { "name": "Two goldfish", "feeding": "A pinch each morning", "notes": "Do not overfeed" }
+      ],
+      "notes": "The vet is Fernhill Animal Clinic, 020 7946 0113."
+    },
+    {
+      "kind": "medicine",
+      "items": [
+        { "who": "Grandpa Leo", "medicine": "Blood pressure tablet", "schedule": "Morning with breakfast" },
+        { "who": "Grandpa Leo", "medicine": "Vitamin D", "schedule": "Morning, with the tablet" },
+        { "who": "Alana", "medicine": "Allergy tablet", "schedule": "Evening, in pollen season" },
+        { "who": "Biscuit", "medicine": "Joint chew", "schedule": "After the evening meal" }
+      ],
+      "notes": "This list is the family's own reminder. It is not medical advice. Ask the surgery about any change."
+    },
+    {
+      "kind": "dates",
+      "items": [
+        { "label": "Boiler service", "date": "September, every year" },
+        { "label": "Home insurance renewal", "date": "14 November" },
+        { "label": "Council tax, first payment", "date": "1 April" },
+        { "label": "Diana's birthday", "date": "3 June" },
+        { "label": "Alana's birthday", "date": "21 August" },
+        { "label": "Miraia's birthday", "date": "9 December" }
+      ]
+    }
+  ]
+}

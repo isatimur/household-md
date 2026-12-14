@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "household-md",
+  "displayName": "Household",
+  "version": "0.1.0",
+  "description": "Give your agent your household details, get a printed home binder. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/household-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/household-md/",
+  "repository": "https://github.com/isatimur/household-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

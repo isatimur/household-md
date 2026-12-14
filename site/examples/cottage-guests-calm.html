@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wren Cottage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,600..900,0..100&amp;family=Nunito:wght@400..800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#dcdad4;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.page{--u:calc(var(--k)*1mm);position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  padding:calc(var(--u)*17) calc(var(--u)*24) calc(var(--u)*11) calc(var(--u)*19);background:var(--paper);color:var(--ink);font-family:var(--body);
+  font-size:calc(var(--k)*var(--scale,1)*13pt);line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16);overflow-wrap:anywhere}
+.page-head{flex:none;margin-bottom:calc(var(--u)*7)}
+.page-kicker{font-size:.66em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:.5em}
+.page-title{font-family:var(--head);font-size:2.5em;line-height:1.04;color:var(--head-ink,var(--ink))}
+.page-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.page-foot{flex:none;display:flex;justify-content:space-between;gap:1em;padding-top:calc(var(--u)*3);font-size:.62em;color:var(--muted)}
+.tabs{position:absolute;top:calc(var(--u)*17);inset-inline-end:0;display:flex;flex-direction:column;align-items:flex-end;gap:calc(var(--u)*1.8)}
+.tab{--tc:var(--t0);writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;width:calc(var(--u)*9);height:calc(var(--u)*17);
+  font-family:var(--head);font-size:.6em;font-weight:700;line-height:1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;color:var(--tab-ink,#fff);
+  background:var(--tc);border-radius:calc(var(--u)*2.4) 0 0 calc(var(--u)*2.4);opacity:.5;overflow:hidden}
+.tab.on{width:calc(var(--u)*13);opacity:1}
+[dir=rtl] .tab{border-radius:0 calc(var(--u)*2.4) calc(var(--u)*2.4) 0}
+.t1{--tc:var(--t1)}.t2{--tc:var(--t2)}.t3{--tc:var(--t3)}.t4{--tc:var(--t4)}.t5{--tc:var(--t5)}
+.grid{width:100%;border-collapse:collapse;table-layout:fixed}
+.grid th{text-align:start;font-size:.7em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.6em .8em}
+.grid td{padding:.85em .8em;vertical-align:top}
+.grid td:first-child{font-weight:700}
+.grid td.ph{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.notes{margin-top:calc(var(--u)*6);font-size:.95em}
+.notes p+p,.notes p+ul,.notes ul+p,.notes ul+ul{margin-top:.7em}
+.notes ul{list-style:none}
+.notes li{position:relative;padding-inline-start:1.3em}
+.notes li::before{content:"";position:absolute;inset-inline-start:.1em;top:.6em;width:.45em;height:.45em;border-radius:50%;background:var(--accent)}
+.sitter{font-size:1.12em;line-height:1.55}
+.wifi-card{position:relative;width:78%;margin:calc(var(--u)*6) auto calc(var(--u)*4);padding:calc(var(--u)*9) calc(var(--u)*10)}
+.wifi-card svg{width:calc(var(--u)*13);height:calc(var(--u)*11);display:block;margin-bottom:calc(var(--u)*3)}
+.wifi-label{font-family:var(--head);font-size:1.9em;line-height:1.05;margin-bottom:calc(var(--u)*5)}
+.wifi-card dl{display:grid;grid-template-columns:max-content 1fr;gap:calc(var(--u)*3.2) calc(var(--u)*5);align-items:center}
+.wifi-card dt{font-size:.72em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wifi-card dd{font-family:var(--mono,var(--body));font-size:1.35em;font-weight:700;padding:.3em .7em;background:var(--chip,rgba(0,0,0,.06));border-radius:.5em;width:fit-content;max-width:100%}
+.cut{text-align:center;font-size:.72em;color:var(--muted);letter-spacing:.04em}
+.cover-body{display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;gap:calc(var(--u)*5)}
+.cover-art{width:calc(var(--u)*92);height:auto;display:block}
+.cover-kicker{font-size:.78em;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.cover-title{font-family:var(--head);font-size:4.1em;line-height:1;color:var(--head-ink,var(--ink));max-width:100%}
+.cover-sub{font-size:1.3em;max-width:80%;color:var(--muted)}
+.cover-address{font-size:.9em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cover-index{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5em .6em;max-width:86%;font-size:.8em}
+.cover-index li{padding:.3em .9em;border-radius:2em;border:1px solid var(--rule);color:var(--ink)}
+.fridge-grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*7) calc(var(--u)*8);align-content:start}
+.fblock h3{font-family:var(--head);font-size:1.45em;line-height:1.1;margin-bottom:.5em;padding-bottom:.3em;border-bottom:2px solid var(--accent)}
+.fblock ul{list-style:none}
+.fblock li{display:flex;justify-content:space-between;gap:.8em;align-items:baseline;padding:.42em 0;border-bottom:1px dotted var(--rule);font-size:1.02em}
+.fblock li b{font-weight:800;text-align:end;white-space:nowrap}
+.fblock li span{min-width:0}
+.fblock li small{display:block;font-size:.76em;color:var(--muted)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.preview .pair{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+.preview figcaption{font:600 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+.theme-calm{--paper:#fbfaf5;--ink:#2e3a2a;--head-ink:#2f4a22;--accent:#b8553c;--muted:#6d7765;--rule:#cfd6c2;--chip:#e9eedf;
+  --head:"Fraunces","Iowan Old Style",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;--body:"Nunito","Avenir Next","Segoe UI","Noto Sans Arabic","Noto Sans JP",sans-serif;
+  --t0:#d8543c;--t1:#e8908a;--t2:#e9a93a;--t3:#8fb07a;--t4:#6b9a62;--t5:#e0753f;
+  background-image:radial-gradient(ellipse 90% 40% at 50% 112%,#dfe8d0 0,#dfe8d0 60%,transparent 61%)}
+.theme-calm .page-title,.theme-calm .cover-title,.theme-calm .wifi-label,.theme-calm .fblock h3{font-weight:850;font-variation-settings:"SOFT" 100,"WONK" 0;letter-spacing:-.01em}
+.theme-calm .page-head{padding-bottom:calc(var(--u)*4);border-bottom:calc(var(--u)*.6) solid var(--accent);border-image:linear-gradient(90deg,var(--accent) 0 14mm,var(--rule) 14mm) 1}
+.theme-calm .grid th{background:#dfe8d0;color:#33502a;padding:.7em .9em}
+.theme-calm .grid th:first-child{border-radius:.7em 0 0 .7em}
+.theme-calm .grid th:last-child{border-radius:0 .7em .7em 0}
+.theme-calm .grid td{border-bottom:1px solid var(--rule)}
+.theme-calm .grid td:first-child{color:#2f4a22}
+.theme-calm .wifi-card{background:#f3f0e4;border-radius:calc(var(--u)*6);box-shadow:0 calc(var(--u)*1.5) calc(var(--u)*5) rgba(60,70,40,.18);border:2px dashed #b9c4a6;color:var(--accent)}
+.theme-calm .wifi-card dd,.theme-calm .wifi-card dt{color:var(--ink)}
+.theme-calm .wifi-card dt{color:var(--muted)}
+.theme-calm .cover-title{font-size:4.6em;font-style:normal}
+.theme-calm .cover-kicker{color:var(--accent)}
+.theme-calm .cover-index li{background:#fff;border-color:#d4dcc6}
+.theme-calm .a-ground{fill:#dfe8d0}.theme-calm .a-trunk{fill:#8a6a4c}.theme-calm .a-leaf{fill:#6f9a5e}.theme-calm .a-leaf2{fill:#8fb578}
+.theme-calm .a-wall{fill:#f2e6cf;stroke:#2f4a22;stroke-width:2}.theme-calm .a-roof{fill:#d8543c}.theme-calm .a-roof-fill{stroke:#2f4a22;stroke-width:2}
+.theme-calm .a-chimney{fill:#c1432f}.theme-calm .a-door{fill:#9a6b4a}.theme-calm .a-win{fill:#cfe2e8;stroke:#2f4a22;stroke-width:2}
+.theme-calm .fblock h3{color:#2f4a22;border-color:#8fb07a}
+.theme-calm .fblock li{border-bottom:1.5px dotted #b9c4a6}
+
+</style>
+</head>
+<body>
+<article class="page theme-calm cover" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Wi-Fi</span><span class="tab t1">Contacts</span><span class="tab t2">Appliances</span><span class="tab t3">Bins</span><span class="tab t4">House-sitter</span></nav>
+<div class="page-body cover-body"><svg class="cover-art" viewBox="0 0 220 150" role="img" aria-label="A small house with a tree">
+<ellipse class="a-ground" cx="110" cy="136" rx="100" ry="9"/>
+<rect class="a-trunk" x="31" y="96" width="6" height="40"/>
+<circle class="a-leaf" cx="34" cy="84" r="22"/><circle class="a-leaf2" cx="24" cy="98" r="14"/>
+<rect class="a-chimney" x="136" y="40" width="12" height="26"/>
+<rect class="a-wall" x="70" y="68" width="100" height="68"/>
+<polygon class="a-roof" points="60,72 120,24 180,72 168,72 120,36 72,72"/>
+<polygon class="a-roof a-roof-fill" points="60,74 120,26 180,74"/>
+<rect class="a-door" x="108" y="100" width="22" height="36" rx="2"/>
+<rect class="a-win" x="80" y="84" width="20" height="20" rx="2"/><rect class="a-win" x="140" y="84" width="20" height="20" rx="2"/>
+<circle class="a-leaf" cx="188" cy="128" r="9"/><circle class="a-leaf2" cx="200" cy="130" r="7"/>
+</svg>
+<p class="cover-kicker">Home binder</p>
+<h1 class="cover-title" dir="auto">Wren Cottage</h1>
+<p class="cover-sub" dir="auto">Welcome. Here is how the house works.</p>
+<p class="cover-address" dir="auto">Wren Cottage, Mill Lane, Example Coast</p>
+<ol class="cover-index"><li>Guest Wi-Fi</li><li>Emergency contacts</li><li>Appliances</li><li>Bin days</li><li>House rules</li></ol></div>
+<footer class="page-foot"><span>Private household information. Keep it at home.</span><span></span></footer></article>
+<article class="page theme-calm kind-wifi" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0 on">Wi-Fi</span><span class="tab t1">Contacts</span><span class="tab t2">Appliances</span><span class="tab t3">Bins</span><span class="tab t4">House-sitter</span></nav>
+<header class="page-head"><p class="page-kicker">Section 1 of 5</p><h2 class="page-title" dir="auto">Guest Wi-Fi</h2></header>
+<div class="page-body"><div class="wifi-card"><svg viewBox="0 0 52 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M4 16a31 31 0 0 1 44 0"/><path d="M12 25a19 19 0 0 1 28 0"/><path d="M20 34a8 8 0 0 1 12 0"/><circle cx="26" cy="41" r="1.5" fill="currentColor"/></svg><p class="wifi-label">Guest Wi-Fi</p><dl><dt>Network</dt><dd dir="auto">WrenCottage-Guest</dd><dt>Password</dt><dd dir="auto">seaside-breeze</dd></dl></div><p class="cut">Cut along the card edge and leave it where guests can see it.</p><div class="notes"><p dir="auto">The signal is best in the front room.</p></div></div>
+<footer class="page-foot"><span dir="auto">Wren Cottage</span><span>2 / 7</span></footer></article>
+<article class="page theme-calm kind-contacts" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Wi-Fi</span><span class="tab t1 on">Contacts</span><span class="tab t2">Appliances</span><span class="tab t3">Bins</span><span class="tab t4">House-sitter</span></nav>
+<header class="page-head"><p class="page-kicker">Section 2 of 5</p><h2 class="page-title" dir="auto">Emergency contacts</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Who</th><th>Role</th><th>Phone</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Emergency services</td><td dir="auto">Police, fire, ambulance</td><td dir="auto" class="ph">999</td><td dir="auto"></td></tr><tr><td dir="auto">Ines Duarte</td><td dir="auto">Your host</td><td dir="auto" class="ph">07700 900601</td><td dir="auto">Call or text, 08:00 to 21:00</td></tr><tr><td dir="auto">Coast Medical Centre</td><td dir="auto">Nearest doctor</td><td dir="auto" class="ph">020 7946 0611</td><td dir="auto"></td></tr><tr><td dir="auto">Harbour Taxis</td><td dir="auto">Local taxi</td><td dir="auto" class="ph">020 7946 0612</td><td dir="auto"></td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Wren Cottage</span><span>3 / 7</span></footer></article>
+<article class="page theme-calm kind-appliances" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Wi-Fi</span><span class="tab t1">Contacts</span><span class="tab t2 on">Appliances</span><span class="tab t3">Bins</span><span class="tab t4">House-sitter</span></nav>
+<header class="page-head"><p class="page-kicker">Section 3 of 5</p><h2 class="page-title" dir="auto">Appliances</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col><col style="width:34%"></colgroup><thead><tr><th>Appliance</th><th>Model</th><th>Warranty until</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Coffee machine</td><td dir="auto">Bean Counter 2</td><td dir="auto">Not needed</td><td dir="auto">Fill the tank, press the green button</td></tr><tr><td dir="auto">Wood burner</td><td dir="auto">Ember 5</td><td dir="auto">Not needed</td><td dir="auto">Logs in the shed. Open the vent first.</td></tr><tr><td dir="auto">Oven</td><td dir="auto">Hearth Range 60</td><td dir="auto">Not needed</td><td dir="auto">Dial 6 is hot</td></tr><tr><td dir="auto">Washing machine</td><td dir="auto">Tumble 7 WM</td><td dir="auto">Not needed</td><td dir="auto">Cottons at 30 degrees</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Wren Cottage</span><span>4 / 7</span></footer></article>
+<article class="page theme-calm kind-bins" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Wi-Fi</span><span class="tab t1">Contacts</span><span class="tab t2">Appliances</span><span class="tab t3 on">Bins</span><span class="tab t4">House-sitter</span></nav>
+<header class="page-head"><p class="page-kicker">Section 4 of 5</p><h2 class="page-title" dir="auto">Bin days</h2></header>
+<div class="page-body"><table class="grid"><colgroup><col><col><col style="width:34%"></colgroup><thead><tr><th>Bin</th><th>Day</th><th>Notes</th></tr></thead><tbody><tr><td dir="auto">Recycling</td><td dir="auto">Friday</td><td dir="auto">Black box by the back door</td></tr><tr><td dir="auto">General waste</td><td dir="auto">Friday</td><td dir="auto">Grey bin by the gate</td></tr><tr><td dir="auto">Food waste</td><td dir="auto">Friday</td><td dir="auto">Small caddy under the sink</td></tr></tbody></table></div>
+<footer class="page-foot"><span dir="auto">Wren Cottage</span><span>5 / 7</span></footer></article>
+<article class="page theme-calm kind-sitter" style="--w:210mm;--h:297mm;--k:1.0000"><nav class="tabs" aria-hidden="true"><span class="tab t0">Wi-Fi</span><span class="tab t1">Contacts</span><span class="tab t2">Appliances</span><span class="tab t3">Bins</span><span class="tab t4 on">House-sitter</span></nav>
+<header class="page-head"><p class="page-kicker">Section 5 of 5</p><h2 class="page-title" dir="auto">House rules</h2></header>
+<div class="page-body"><div class="sitter"><ul><li dir="auto">Check-out is at 10:00</li><li dir="auto">No shoes upstairs, please</li><li dir="auto">Leave the key in the lockbox</li></ul>
+<p dir="auto">The beach is a five-minute walk down Mill Lane. Take a torch after dark. The path is steep.</p>
+<p dir="auto">Thank you for staying.</p></div></div>
+<footer class="page-foot"><span dir="auto">Wren Cottage</span><span>6 / 7</span></footer></article>
+<article class="page theme-calm fridge" style="--w:210mm;--h:297mm;--k:1.0000">
+<header class="page-head"><p class="page-kicker">Fridge page</p><h2 class="page-title" dir="auto">Wren Cottage</h2></header>
+<div class="page-body"><div class="fridge-grid"><section class="fblock"><h3 dir="auto">Call first</h3><ul><li><span dir="auto">Emergency services<small>Police, fire, ambulance</small></span><b dir="auto">999</b></li><li><span dir="auto">Ines Duarte<small>Your host</small></span><b dir="auto">07700 900601</b></li><li><span dir="auto">Coast Medical Centre<small>Nearest doctor</small></span><b dir="auto">020 7946 0611</b></li><li><span dir="auto">Harbour Taxis<small>Local taxi</small></span><b dir="auto">020 7946 0612</b></li></ul></section><section class="fblock"><h3 dir="auto">Bin days</h3><ul><li><span dir="auto">Recycling<small>Black box by the back door</small></span><b dir="auto">Friday</b></li><li><span dir="auto">General waste<small>Grey bin by the gate</small></span><b dir="auto">Friday</b></li><li><span dir="auto">Food waste<small>Small caddy under the sink</small></span><b dir="auto">Friday</b></li></ul></section></div></div>
+<footer class="page-foot"><span>Pin this page where everyone can see it.</span><span>7 / 7</span></footer></article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(c){var b=c.querySelector('.page-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

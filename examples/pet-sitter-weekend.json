@@ -1,0 +1,46 @@
+{
+  "title": "Weekend at the Larks",
+  "subtitle": "Two dogs, one parrot and a very polite goat.",
+  "address": "Larks Rest, Hollow Road, Example Village",
+  "theme": "noticeboard",
+  "paper": "a4",
+  "lang": "en",
+  "sections": [
+    {
+      "kind": "contacts",
+      "title": "Who to call",
+      "items": [
+        { "name": "Marta Lark", "role": "Owner, away until Monday", "phone": "07700 900401", "notes": "Texts are fine" },
+        { "name": "Tomasz Lark", "role": "Owner", "phone": "07700 900402" },
+        { "name": "Hollow Vets", "role": "Emergency vet", "phone": "020 7946 0411", "notes": "Open at all hours" },
+        { "name": "Bea Marsh", "role": "Neighbour", "phone": "07700 900403", "notes": "Knows the goat" }
+      ]
+    },
+    {
+      "kind": "pets",
+      "items": [
+        { "name": "Juniper, the lurcher", "feeding": "A cup of kibble at 07:00 and 18:00", "notes": "Loves the field. Slip lead hangs by the door." },
+        { "name": "Moss, the terrier", "feeding": "Half a cup at 07:00 and 18:00", "notes": "Scared of the vacuum. Keeps to the kitchen at night." },
+        { "name": "Captain, the parrot", "feeding": "Fruit and seed at 08:00", "notes": "Cover the cage at 20:00. He says hello to everyone." },
+        { "name": "Nibbles, the goat", "feeding": "Hay twice a day, fresh water", "notes": "Gate latch is stiff. Lift it, then push." }
+      ]
+    },
+    {
+      "kind": "sitter",
+      "notes": "Welcome, and thank you.\n\n- Dogs sleep downstairs, not on the sofa (they will try)\n- Lock the henhouse at dusk\n- Spare key is under the blue pot by the shed\n\nThe fridge has a meal for you each night. Help yourself to tea and anything on the top shelf."
+    },
+    {
+      "kind": "wifi",
+      "network": "LarksRest",
+      "password": "goat-and-parrot",
+      "notes": "The signal is weak in the barn. Walk back to the kitchen for a better one."
+    },
+    {
+      "kind": "bins",
+      "items": [
+        { "name": "Recycling", "day": "Wednesday", "notes": "Box by the gate" },
+        { "name": "General waste", "day": "Wednesday", "notes": "Every second week" }
+      ]
+    }
+  ]
+}
